@@ -1,0 +1,62 @@
+# Dependencies
+node_modules
+.npm
+.pnpm-store
+
+# Build outputs
+dist
+build
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.local
+.env.production
+.env.development
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+logs
+
+# Temporary files
+*.tmp
+.cache
+.temp
+
+# Replit specific
+.upm
+.config
+.breakpoints
+replit.nix
+.replit
+
+# Server public files
+server/public
+
+# Vite
+vite.config.ts.*
+
+# Compressed files
+*.tar.gz
+*.zip
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Coverage
+coverage
+.nyc_output
